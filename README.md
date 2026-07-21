@@ -1,5 +1,5 @@
 # Snake-game-ver-1.7-
-Snake Game
+Snake Game（大一下项目实训作业）
 
 游戏简介
 
@@ -39,6 +39,8 @@ Snake Game
  →           向右移动
 
  ESC          返回菜单
+
+ SPACE        游戏暂停
 
  ⸻
 
